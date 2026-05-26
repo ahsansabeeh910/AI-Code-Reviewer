@@ -1,0 +1,9 @@
+streamlit
+transformers==4.38.2
+sentencepiece
+torch
+accelerate
+plotly
+pandas
+radon
+bandit
